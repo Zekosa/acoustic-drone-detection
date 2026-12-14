@@ -1,0 +1,6 @@
+domain,windows,groups,drone,background_or_interference,notes
+ITU,824,13,674,150,"archived benchmark subset; groups are dataset-specific, not equivalent independent sessions"
+Svanstrom,890,89,300,590,"archived benchmark subset; groups are dataset-specific, not equivalent independent sessions"
+SEU,224,83,112,112,"archived benchmark subset; groups are dataset-specific, not equivalent independent sessions"
+UaVirBASE,716,132,512,204,"archived benchmark subset; groups are dataset-specific, not equivalent independent sessions"
+DDL,200,36,200,0,positive only
