@@ -131,3 +131,18 @@ All five datasets influenced later development decisions; there is no blind sixt
 ## Attribution and release status
 
 This independent research is not affiliated with dataset creators or model publishers. Consult the [third-party sources and publication boundaries](docs/portfolio/THIRD_PARTY_SOURCES.md) for attribution and outstanding permissions checks. The project is a research-release candidate; public redistribution and code licensing remain subject to the owner's final review. No permission to redistribute upstream recordings or pretrained weights is implied.
+
+## Scientific Publication and Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25208237.svg)](https://doi.org/10.5281/zenodo.25208237)
+
+The scientific preprint and supplementary technical report are openly available through Zenodo.
+
+### Cite this research
+
+M. Abou Nasa, "Acoustic Drone Detection Under Domain Shift: A Comparative Study of Physics-Based DSP, Adaptive Estimation, and Learned Acoustic Representations," Zenodo, Dec. 2026. doi: 10.5281/zenodo.25208237.
+
+https://doi.org/10.5281/zenodo.25208237
+
+Publication status: Independent scientific preprint, not peer-reviewed.
+
